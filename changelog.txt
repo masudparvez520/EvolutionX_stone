@@ -1,0 +1,41 @@
+========================================
+Evolution X v12.4 | Android 17 (CP2A.260605.016)
+Device: Xiaomi / Redmi / POCO (stone — sunstone / moonstone)
+Build Date: 2026-11-29
+Build Type: Unofficial (GMS / GApps included)
+Signing: release-keys (private signing keys)
+Security Patch: 2026-11-01
+Kernel: 5.4.305-Vertex-Awakened
+Maintainer: Masud Parvez
+========================================
+
+Download:
+- ROM ZIP (GoFile.io): https://gofile.io/d/C8DwTxMB
+- File: EvolutionX-17.0-20261129-stone-12.4-Unofficial.zip (2,580,758,003 bytes)
+- MD5: 79e5100fdee2bfae315579c12f23c203
+- SHA-256: ba824661a7d1e95199c829c37752ff61016b84326fcf1094b03452c0862e8c5e
+
+Device Changelog:
+- Initial Evolution X v12.4 (Android 17 / cp2a) bringup for stone (sunstone / moonstone)
+- Signed build with private release-keys (verified APKs, APEXes, and OTA certificates)
+- Included GMS (WITH_GMS=true), Basic Call Recorder (TARGET_INCLUDE_BCR=true), and Dolby Atmos (hardware/dolby, AudioFX excluded)
+- Blur configuration:
+  - Enabled TARGET_ENABLE_BLUR and SurfaceFlinger background blur support
+  - Configured RenderEngine blur algorithm to kawase_darkmoon for Adreno 619 GPU performance
+  - Enabled AxBlur / dialog & surface blurs (ro.custom.blur.enable=true)
+- Safe performance & memory optimizations:
+  - Enabled SURFACE_FLINGER_BOOST, PERF_ANIM_OVERRIDE, and 120Hz frame_rate_category_high
+  - Speed-preopted XiaomiParts via PRODUCT_DEXPREOPT_SPEED_APPS
+  - Differentiated 4GB / 6GB / 8GB Dalvik heap tiers in libinit
+  - Added balanced LMKD tuning (ro.lmk.kill_heaviest_task=true, ro.lmk.kill_timeout_ms=100)
+- Build & tree fixes:
+  - Switched hardware/xiaomi dependency to LineageOS lineage-24.0 to avoid DSPVolumeSynchronizer conflict
+  - Dropped unavailable TARGET_KERNEL_CLANG_VERSION (r639965) to build kernel with Evolution X default Clang
+  - Added cp2a lunch combos in AndroidProducts.mk and evolution.dependencies manifest
+  - Removed LineageOS UpdaterOverlayStone and redundant vendor/bcr inherit
+  - Set maintainer summary to Masud Parvez and cleared upstream donate URL in SettingsOverlayStone
+
+Flashable Images (GitHub Release, <2GB):
+- boot.img (128 MB)
+- dtbo.img (8.0 MB)
+- vendor_boot.img (96 MB)
