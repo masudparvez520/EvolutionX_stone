@@ -1,48 +1,16 @@
-========================================
-Evolution X v12.5 | Android 17 (CP2A.260605.016) - Mic Fix Rebuild
-Device: Xiaomi / Redmi / POCO (stone — sunstone / moonstone)
-Build Date: Thu Dec 3 17:49:45 UTC 2026 (timestamp: 1796320185)
-Build Type: Unofficial (Vanilla — no GApps included, userdebug)
-Signing: test-keys
-Security Patch: 2026-12-01 (Vendor: 2026-02-01)
-Kernel: 5.4.305-Vertex-Awakened (#1 SMP PREEMPT Thu Dec 3 18:20:13 UTC 2026)
+Evolution X 12.5 Vanilla | stone (2026-12-03) - Mic Fix Rebuild
+
+Android 17 (CP2A.260605.016)
+Security Patch: 2026-12-01
+Kernel: 5.4.305-Vertex-Awakened
 Maintainer: Masud Parvez
-========================================
 
-Download:
-- ROM ZIP (GitHub Release): https://github.com/masudparvez520/EvolutionX_stone/releases/download/v12.5-20261203-micfix/EvolutionX-17.0-20261203-stone-12.5-Vanilla-Unofficial.zip
-- File: EvolutionX-17.0-20261203-stone-12.5-Vanilla-Unofficial.zip
-- Size: 1,464,128,046 bytes (1.36 GiB)
-- MD5: 676193d03225458bece8e824b3da93e9
-- SHA-256: 8b8a63daa29a6ca32ea0f97457c73fa1307d8aacf61ac5fec884a52f5c8f0058
+What's new:
+- Mic audio fix (voice recording path updated)
+- Bluetooth off by default on first boot
+- Task snapshots use less memory
+- Media player turbulence noise disabled
+- Maintainer name now shows in Settings
 
-Flashable Images (GitHub Release):
-- boot.img
-  - Size: 134,217,728 bytes (128 MiB)
-  - MD5: 3e75586fbd2aef7c29aa1d4045bffa04
-  - SHA-256: 4d9b0612e6304e58f6508837710c2af4aa7f352cc35074fb6716f005829d94b2
-- dtbo.img
-  - Size: 8,388,608 bytes (8 MiB)
-  - MD5: fbc051455c2e042d1bd42b5f7c780cbb
-  - SHA-256: d38c75eef154f9345c8074b63671dc8a771ed23edac26f62f3edf1314d1871a9
-- vendor_boot.img
-  - Size: 100,663,296 bytes (96 MiB)
-  - MD5: 1460c403c2d158a2037f3c849100c1e2
-  - SHA-256: f206d711381870dd20db10c8d4281c63409222f93b2da3798c066f69341bf994
-
-Device Changelog:
-- Merged Mayuresh's latest upstream/17 changes into evox-17 (commit 8d0699b)
-- Mic audio fix:
-  - Updated audio/mixer_paths*.xml (mixer_paths.xml, mixer_paths_qrd.xml, mixer_paths_qrdsku1.xml, mixer_paths_usbc.xml) and audio/audio_platform_info*.xml
-  - Routed audio-record paths (TX_CDC_DMA_TX_3, TX_CDC_DMA_TX_4 headset-mic, USB_AUDIO_TX, SLIM_7_TX bt-sco) via MultiMedia2 (replacing MultiMedia1)
-  - Routed audio-record-compress2 paths via MultiMedia5 (replacing MultiMedia17)
-  - Dropped TX_DEC2 Volume override in audio-record-voip
-- Overlay changes:
-  - FrameworkOverlayStone: set config_highResTaskSnapshotScale to 0.7
-  - SettingsOverlayStone: set build_maintainer_summary to Masud Parvez
-  - SettingsProviderOverlayStone: set def_bluetooth_on to false
-  - SimpleDeviceConfigOverlayStone: disabled camera pinning (pin_camera=false) and nearby test/legacy broadcast flags; removed UpdaterOverlayStone
-  - SystemUIOverlayStone: disabled config_turbulenceNoise
-- Device configuration (lineage_stone.mk):
-  - Evolution X 12.5 Vanilla (WITH_GMS=false), Android 17 (CP2A.260605.016), security patch 2026-12-01
-  - EVO_MAINTAINER=Masud Parvez, TARGET_INCLUDE_BCR=true, TARGET_ENABLE_BLUR=true (kawase_darkmoon), TARGET_EXCLUDES_AUDIOFX=true, SURFACE_FLINGER_BOOST=true, PERF_ANIM_OVERRIDE=true, 120Hz frame_rate_category_high
+ROM: EvolutionX-17.0-20261203-stone-12.5-Vanilla-Unofficial.zip (1.36 GiB)
+MD5: 676193d03225458bece8e824b3da93e9
