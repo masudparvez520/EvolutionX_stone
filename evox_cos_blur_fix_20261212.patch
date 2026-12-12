@@ -1,0 +1,13 @@
+diff --git a/packages/SystemUI/src/com/android/systemui/qs/panels/ui/compose/infinitegrid/ColorOSGlassBlur.kt b/packages/SystemUI/src/com/android/systemui/qs/panels/ui/compose/infinitegrid/ColorOSGlassBlur.kt
+index 48b78575f..f01144cd3 100644
+--- a/packages/SystemUI/src/com/android/systemui/qs/panels/ui/compose/infinitegrid/ColorOSGlassBlur.kt
++++ b/packages/SystemUI/src/com/android/systemui/qs/panels/ui/compose/infinitegrid/ColorOSGlassBlur.kt
+@@ -73,7 +73,7 @@ internal val LocalColorOSGlassBlur = compositionLocalOf<ColorOSGlassBlur?> { nul
+  * The blur radius. It is 62px on a 440dpi device, the one the glass was matched against ColorOS
+  * on, and scales with the density like the tiles it blurs behind do.
+  */
+-private val ColorOSGlassBlurRadius = 22.5.dp
++private val ColorOSGlassBlurRadius = 16.dp
+ 
+ /**
+  * Overrides the blur radius, in pixels, to match it by eye on a device:

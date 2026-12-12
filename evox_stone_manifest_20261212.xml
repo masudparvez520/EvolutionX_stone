@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="github-stone" fetch="https://github.com/" />
+  <project name="masudparvez520/device_xiaomi_stone_new" path="device/xiaomi/stone" remote="github-stone" revision="evox-17" />
+  <project name="mayuresh2543/vendor_xiaomi_stone" path="vendor/xiaomi/stone" remote="github-stone" revision="17" />
+  <project name="mayuresh2543/kernel_xiaomi_stone" path="kernel/xiaomi/stone" remote="github-stone" revision="17" />
+  <project name="LineageOS/android_hardware_xiaomi" path="hardware/xiaomi" remote="github-stone" revision="lineage-24.0" />
+  <project name="mayuresh-sources/hardware_dolby" path="hardware/dolby" remote="github-stone" revision="sony-A17" />
+</manifest>
